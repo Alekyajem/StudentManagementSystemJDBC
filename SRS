@@ -1,0 +1,84 @@
+# Software Requirements Specification (SRS)  
+## Student Management System
+
+## 1. Introduction
+
+### 1.1 Purpose
+The Student Management System is designed to automate and simplify the process of managing student records in an educational institution. It provides functionalities for adding, updating, deleting, and viewing student information. The system aims to reduce manual record-keeping and improve data accuracy and accessibility.
+
+### 1.2 Scope
+The system allows administrators to:
+- Add new student records
+- Update existing student information
+- Delete student records
+- View student details
+
+The system uses a database to store and retrieve student data and is built using Java with Maven as the build tool.
+
+### 1.3 Definitions, Acronyms, and Abbreviations
+- **SRS**: Software Requirements Specification  
+- **DB**: Database  
+- **Maven**: A build automation tool used for Java projects  
+
+### 1.4 References
+- Java Development Kit (JDK 17)  
+- Apache Maven  
+- MySQL Database (or any compatible database)  
+
+## 2. Overall Description
+
+### 2.1 Product Perspective
+The Student Management System is a standalone desktop application that interacts with a relational database. It provides a user interface for administrators to manage student data efficiently.
+
+### 2.2 Product Functions
+- **Add Student**: Input student details and save to the database  
+- **Update Student**: Modify existing student records  
+- **Delete Student**: Remove student records from the database  
+- **View Students**: Display a list of students with details  
+
+### 2.3 User Characteristics
+- Users are administrators with basic knowledge of operating the system  
+- Users must have access to the database credentials  
+
+### 2.4 Constraints
+- Java 17 must be installed on the machine  
+- Maven must be used to build the project  
+- Database must be accessible for CRUD operations  
+
+## 3. Functional Requirements
+
+| ID   | Requirement Description                              |
+|------|-----------------------------------------------------|
+| FR1  | The system shall allow adding new student records  |
+| FR2  | The system shall allow updating existing student records |
+| FR3  | The system shall allow deleting student records   |
+| FR4  | The system shall allow viewing all student details|
+| FR5  | The system shall validate input data before saving to the database |
+| FR6  | The system shall connect to a relational database for storing student data |
+
+## 4. Non-Functional Requirements
+- **Performance**: The system should respond within 2 seconds for all database operations  
+- **Usability**: User-friendly interface for administrators  
+- **Reliability**: System should handle database connection errors gracefully  
+- **Portability**: The system should run on Windows, Linux, or Mac with Java 17 installed  
+
+## 5. System Design
+- Project structure:
+StudentManagementSystem/
+│
+├── pom.xml # Maven project file
+├── src/ # Java source code
+└── (optional) .gitignore
+
+- Maven is used for project management and dependency handling  
+- Database configuration is stored in a configuration file (e.g., `application.properties` or `DBConfig.java`)  
+
+## 6. Assumptions and Dependencies
+- Java 17 and Maven must be installed  
+- Database server (MySQL or compatible) must be running  
+- Users will have correct access to database credentials  
+
+## 7. Appendices
+- Any additional diagrams, ER diagrams, or database schemas can be added here  
+- Instructions for running the project:
+mvn clean install
