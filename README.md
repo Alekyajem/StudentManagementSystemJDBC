@@ -39,7 +39,7 @@ StudentManagementSystem/
 1. Create a database called `studentdb` (or any preferred name).  
 2. Update your database credentials in the configuration file (e.g., `DBConfig.java` or `application.properties`):
 
-#**properties**
+##**properties**##
 username="your username"
 password="your password"
 database_name=studentdb
@@ -54,7 +54,7 @@ CREATE TABLE students (
     course VARCHAR(50)
 );
 
-#**How to Run the Project**
+##**How to Run the Project**##
 
 Open the project in your preferred IDE (Eclipse, IntelliJ, or VS Code).
 
@@ -66,7 +66,7 @@ Run the main class to start the application.
 
 Interact with the system using the console (if it’s console-based) or the GUI (if implemented).
 
-#**Features / Functionalities**
+##**Features / Functionalities**##
 
 Add Student: Enter student name, age, and course
 Update Student: Modify existing student details using ID
